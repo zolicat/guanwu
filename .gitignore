@@ -1,0 +1,30 @@
+# Generated packages and build output
+/out/
+*.apk
+*.aab
+*.idsig
+*.dex
+*.class
+*.log
+
+# Do not commit signing or service credentials
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.key
+*.pem
+*.pass
+.env
+.env.*
+local.properties
+keystore.properties
+signing.properties
+
+# Local tools
+node_modules/
+.gradle/
+.idea/
+*.iml
+.DS_Store
+._*

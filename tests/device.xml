@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="studio.guanwu.check">
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36"/>
+  <application android:label="Guanwu checks"/>
+  <instrumentation android:targetPackage="studio.guanwu.design" android:name=".DeviceCheck"/>
+</manifest>

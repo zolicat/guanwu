@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img">
+<title>一个人有多高</title>
+<rect x="0" y="0" width="600" height="400" rx="0" fill="#173f51" /><path fill="#ca6c49" d="M0 0H600V400H450V193A150 150 0 1 0 150 193V400H0Z" /><path fill="#864736" d="M150 353V193A150 150 0 1 1 450 193V353H411V198A132 132 0 1 0 150 198Z" /><rect x="0" y="350" width="600" height="50" rx="0" fill="#e6bd86" /><path fill="none" d="M0 192H150M450 192H600" stroke="#b4613c" stroke-width="2" /><path fill="none" d="M0 232H150M450 232H600" stroke="#b4613c" stroke-width="2" /><path fill="none" d="M0 272H150M450 272H600" stroke="#b4613c" stroke-width="2" /><path fill="none" d="M0 312H150M450 312H600" stroke="#b4613c" stroke-width="2" /><circle cx="350" cy="302" r="5" fill="#f5ebd7" /><path fill="#f5ebd7" d="M344 309H357L362 334H355V350H351L350 332L348 350H344V334H340Z" /><path fill="#92533b" d="M344 350H356L283 375H265Z" />
+</svg>

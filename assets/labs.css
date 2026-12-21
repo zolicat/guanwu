@@ -1,0 +1,160 @@
+.lab-panel {
+  --lab-font: ui-monospace, "SFMono-Regular", "Roboto Mono", monospace;
+  color: var(--ink);
+  max-width: 620px;
+  margin: 0 auto;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  scroll-margin-top: 72px;
+}
+.lab-panel * { box-sizing: border-box }
+.lab-panel button {
+  color: inherit; padding: 0; margin: 0; font: inherit;
+  display: inline-flex; align-items: center; justify-content: center;
+  gap: 5px; min-height: 42px; cursor: pointer; transition: transform .1s;
+}
+.lab-panel button:active:not(:disabled) { transform: translateY(1.5px) }
+.lab-panel button:focus-visible, .lab-panel input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+.lab-panel button:disabled { cursor: default }
+.lab-tools,.lab-row,.lab-fader,.lab-measures,.lab-names,.lab-stats,.lab-keys,.lab-compare {display:flex;align-items:center}
+.lab-tools,.lab-stats {justify-content:space-between}
+.lab-panel .lab-keys {
+  padding: 3px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 7px;
+}
+.lab-panel .lab-keys button {
+  min-height: 36px;
+  min-width: 0;
+  font-size: 14px;
+  flex: 1 1 0;
+  padding: 0 7px;
+  white-space: nowrap;
+  color: var(--muted);
+}
+.lab-tools .lab-keys button { min-width: 53px }
+.lab-panel button[aria-pressed=true] {
+  color: var(--ink);
+  font-weight: 650;
+  background: var(--paper);
+  border-radius: 4px;
+  box-shadow: 0 1px 3px #36281c25;
+}
+.lab-keys i { width: 12px; height: 12px; border-radius: 50%; box-shadow: inset 0 0 0 1px #0001 }
+.lab-dims,.lab-reset,.lab-stats,.lab-names {color: var(--muted);font-size:13px}
+.lab-tools .lab-reset { font-size: 13px; min-width: 48px }
+.lab-room {
+  margin: 12px 0 0;
+  background: #e8e3d9;
+  overflow: hidden;
+  border-radius: 5px;
+}
+.lab-room canvas, .lab-landscape {
+  display: block; width: 100%; height: auto;
+  touch-action: none; -webkit-user-select: none; user-select: none;
+}
+.lab-room canvas { cursor: grab; aspect-ratio: 1000/848; object-fit:contain }
+.lab-room canvas:active {cursor:grabbing}
+.lab-measures {
+  padding: 13px 0; margin: 0 0 10px;
+  border-bottom: 1px solid var(--line);
+}
+.lab-measures div {
+  flex: 1; font-size: 12px;
+  text-align: center; color: var(--muted);
+}
+.lab-measures div+div { border-left: 1px solid var(--line) }
+.lab-measures span { display:block; line-height:1.5; margin-bottom:4px }
+.lab-measures strong {
+  font: 500 22px/1.1 var(--lab-font);
+  color: var(--ink); letter-spacing: -.05em;
+}
+.lab-measures strong.lab-alert { color:var(--accent) }
+.lab-space .lab-cue {
+  font-size: 14px; margin: 0 2px 15px; line-height:1.6;
+  min-height: 3.2em;
+}
+.lab-fader {
+  gap: 12px; min-height: 48px;
+}
+.lab-fader span,.lab-row>span { min-width: 2.1em; color:var(--muted) }
+.lab-practice .lab-fader span { min-width:3em }
+.lab-fader input[type=range] {
+  -webkit-appearance:none; appearance:none; flex:1; min-width:0; width:0;
+  height: 5px; border-radius: 8px; margin: 0; background:var(--line);
+  cursor: pointer; accent-color: var(--accent);
+  box-sizing: content-box;
+  padding: 19px 0;
+  background-clip: content-box !important;
+  outline-offset: 2px;
+}
+.lab-fader input[type=range]::-webkit-slider-thumb {
+  appearance:none; -webkit-appearance:none;
+  width: 23px; height: 23px; border-radius: 50%;
+  background: var(--ink); border: 3px solid var(--paper);
+  box-shadow: 0 0 0 1px var(--line), 0 2px 2px #3a2e211a;
+}
+.lab-fader input[type=range]:active::-webkit-slider-thumb { background: var(--accent); transform:scale(1.08) }
+.lab-fader input[type=range]:disabled {cursor:auto}
+.lab-fader input[type=range]:disabled::-webkit-slider-thumb {background:var(--muted)}
+.lab-fader output { text-align:right; font: 14px var(--lab-font); min-width: 6.1ch }
+.lab-practice .lab-fader output { min-width: 4.5ch }
+.lab-row { gap: 10px; margin-top: 9px }
+.lab-row .lab-keys{ flex:1 }
+.lab-panel .lab-main {
+  background:var(--ink);color:var(--paper);
+  border-radius: 6px;
+  width:100%; min-height: 49px; margin-top:18px;
+  font-weight: 600; font-size: 15px; gap:8px;
+  scroll-margin-bottom: 108px;
+}
+.lab-panel .lab-main:disabled {opacity:.45}
+.lab-panel .lab-foot {
+  color:var(--muted); font-size:12px; line-height:1.7;
+  margin:12px 0 26px;
+}
+.lab-stats {padding: 16px 0 12px; border-bottom:1px solid var(--line)}
+.lab-practice h2 {
+  font-family:var(--serif); letter-spacing:.01em;
+  font-size:23px; line-height:1.4; margin:18px 0 7px; font-weight:700;
+}
+.lab-brief {font-size:15px;line-height:1.6;margin:0 0 16px}
+.lab-practice .lab-landscape {cursor:crosshair; margin:0 0 10px; border-radius:4px}
+.lab-swatches {
+  height: clamp(136px,45vw,260px); display:flex;
+  overflow:hidden; border-radius:5px; border:1px solid var(--line)
+}
+.lab-swatches div, .lab-names span { flex:1 }
+.lab-names {text-align:center;margin:8px 0 10px}
+.lab-compare {gap:12px;align-items:stretch}
+.lab-panel .lab-poster {
+  background: var(--surface); border:1px solid var(--line);
+  display:flex; flex:1; flex-direction:column; gap:0; padding:4px 4px 0;
+  min-width:0; border-radius:6px; color:var(--muted)
+}
+.lab-panel .lab-poster[aria-pressed=true] {
+  border-color:var(--accent); box-shadow:inset 0 0 0 1px var(--accent);
+  color:var(--accent)
+}
+.lab-panel .lab-poster:disabled {opacity:1}
+.lab-poster svg { display:block;width:100%; height:auto; border-radius:2px; aspect-ratio:180/225 }
+.lab-poster b {line-height: 38px;font-size:13px;font-weight:600}
+.lab-result { margin-top: 15px; border-left: 2px solid var(--accent); padding: 0 0 0 13px }
+.lab-result p {line-height:1.7;}
+.lab-result strong {
+  color:var(--accent); font-size:19px;line-height:1.5; margin-bottom:4px; display:block
+}
+@media(max-width:365px) {
+  .lab-panel .lab-keys button { font-size:13px;padding:0 3px;gap:4px }
+  .lab-tools .lab-keys button { min-width:44px }
+  .lab-dims,.lab-tools .lab-reset {font-size:12px}
+  .lab-fader {gap:10px}
+  .lab-compare {gap:8px}
+  .lab-poster b {font-size:12px}
+}
+@media(min-width:690px) {
+  .lab-space .lab-room { max-width: min(100%, 56vh); margin:20px auto 0 }
+  .lab-practice .lab-landscape { width:min(100%,63vh); margin:14px auto }
+}
+@media(prefers-reduced-motion:reduce) { .lab-panel button {transition:none} }

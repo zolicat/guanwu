@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img">
+<title>让空白有形状</title>
+<rect x="0" y="0" width="600" height="400" rx="0" fill="#174a4d" /><ellipse cx="317" cy="328" rx="204" ry="17" fill="#0b3537" /><path fill="none" d="M351 168C508 53 531 256 374 268" stroke="#f5ebd7" stroke-width="31" /><path fill="#f5ebd7" d="M178 159Q275 115 383 157L408 276Q406 332 295 332Q178 332 160 284L158 233L80 135L103 119L174 169Z" /><path fill="#f5ebd7" d="M186 139Q273 70 376 137Z" /><circle cx="277" cy="86" r="21" fill="#d94922" /><path fill="#e3d5b2" d="M170 240Q269 277 396 209L407 273Q311 346 188 288Z" /><path fill="none" d="M177 158Q267 149 383 157" stroke="#174a4d" stroke-width="5" />
+</svg>

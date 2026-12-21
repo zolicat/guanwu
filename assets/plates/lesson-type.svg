@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img">
+<title>字距里的节拍</title>
+<rect x="0" y="0" width="600" height="400" rx="0" fill="#e9e5d8" /><path fill="none" d="M76 101H520 M76 286H520 M124 54V324 M482 54V324" stroke="#789396" stroke-width="1.5" stroke-dasharray="5 6"/><path fill="#1b2526" d="M108 286L184 101H233L309 286H259L244 246H172L157 286ZM185 210H231L208 146Z" fill-rule="evenodd"/><path fill="#1b2526" d="M256 101H309L358 234L407 101H458L382 286H333Z" /><path fill="#d94922" d="M238 97L253 97L332 291H317Z" /><path fill="none" d="M263 320H364M263 309V331M364 309V331" stroke="#d94922" stroke-width="4" />
+</svg>

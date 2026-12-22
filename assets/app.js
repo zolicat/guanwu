@@ -23,7 +23,7 @@
   const btn=(action,label,ic,cls='iconbtn')=>`<button class="${cls}" data-act="${action}" aria-label="${label}" title="${label}">${icon(ic)}</button>`
   const tabs={today:['今日','sun'],explore:['探索','compass'],learn:['学堂','book-2'],lab:['工坊','tools'],saved:['收藏','bookmark']}
   let news
-  const heads={project:'作品图集',compare:'作品对比',classic:'典藏选编',article:'设计笔记',search:'搜索',week:'本周设计',settings:'设置',practice:'审美训练',space:'空间实验室',studio:'图片赏析',color:'色彩实验室'}
+  const heads={lighting:'光影实验室',project:'作品图集',compare:'作品对比',classic:'典藏选编',article:'设计笔记',search:'搜索',week:'本周设计',settings:'设置',practice:'审美训练',space:'空间实验室',studio:'图片赏析',color:'色彩实验室'}
   const book=id=>all.find(x=>x.id===id)||news?.read(id)||state.saved[id]
   const mark=id=>btn(`pin:${id}`,state.saved[id]?'编辑收藏':'收藏',state.saved[id]?'bookmark-filled':'bookmark',`circlebtn ${state.saved[id]?'accent':''}`)
   const task=t=>`<div class="task"><b>动手试试</b><p>${t}</p></div>`
@@ -52,12 +52,13 @@
       <div class="row"><div class="grow"><h1>${a.title}</h1><div class="muted">${meta(a)}</div></div>${mark(a.id)}</div>
       <p class="hook">${a.hook}</p><div class="tools"><button class="primary" data-act="article:${a.id}">拆解作品 ${icon('arrow-right',18)}</button><div class="inline">${btn('previous','上一件','chevron-left','circlebtn')}${btn('next','下一件','chevron-right','circlebtn')}</div></div></div></div>
       ${news.homeWeek()}${news.recommended()}
-      ${section('设计学堂','learn')}<div class="rail">${lessons.slice(0,6).map(tile).join('')}</div>
+      ${section('设计学堂','learn')}<div class="rail">${[lessons.find(x=>x.stage),...lessons.slice(0,5)].map(tile).join('')}</div>
       ${section('风格图鉴','explore:styles')}<div class="rail">${styles.slice(0,7).map(tile).join('')}</div>`
   }
   function filters(items,current,act='filter'){
     return `<div class="filters">${items.map((label,i)=>`<button data-act="${act}:${i}" class="${current===i?'selected':''}">${esc(label)}</button>`).join('')}</div>`
   }
+  const lightEntry=`<button class="li-entry" data-act="lighting"><img src="plates/lesson-layers.svg" alt=""><div class="grow"><strong>光影与灯光设计</strong><span class="small">室内、电影、杂志 · 动手布光</span></div>${icon('arrow-right',17)}</button>`
   function catalog(){
     const course=route.name==='learn', kind=route.id||'online'
     const groups=`<div class="groups libraryGroups">${['online','arts','styles','masters'].map((k,i)=>`<button data-act="group:${k}" class="${k===kind?'chosen':''}">${['在线','馆藏','风格','大师'][i]}</button>`).join('')}</div>`
@@ -69,7 +70,7 @@
     const count=lessons.filter(x=>state.passed[x.id]).length
     return (course?`<div class="topline"><span class="kicker">设计入门 · 答对 ${count} / ${lessons.length} 课</span>
       <button class="subtle inline" data-act="article:${(lessons.find(x=>!state.passed[x.id])||lessons[0]).id}">${count===lessons.length?'复习':count?'继续学习':'开始学习'} ${icon('arrow-right',17)}</button></div>`:
-      groups)+filters(options,f)+
+      groups)+(course ? lightEntry : '')+filters(options,f)+
       (course?`<div class="bookList">${subset.map(x=>row(x,`${String(lessons.indexOf(x)+1).padStart(2,'0')} / ${x.area}`)).join('')}</div>`:
       `<div class="grid shelf">${subset.map(tile).join('')}</div>`)
   }
@@ -87,8 +88,8 @@
   function article(x){
     const q=x.quiz, ix=route.answer??(state.passed[x.id]?q?.correct:undefined)
     const subject=companion[x.id]||x.id.replace(/^lesson-/,'')
-    const action=assignments[subject]
-    const exercise=action&&({practice:'做一道练习',space:'试摆房间',studio:'对照原作',color:'试配颜色'})[action.split(':')[0]]
+    const action=x.stage?'lighting:'+x.stage:assignments[subject]
+    const exercise=action&&({lighting:'打开光影实验室',practice:'做一道练习',space:'试摆房间',studio:'对照原作',color:'试配颜色'})[action.split(':')[0]]
     const series=x.analysis?ART:q?lessons:styles.includes(x)?styles:masters
     const next=series[(series.indexOf(x)+1)%series.length]
     return `<article class="reading"><figure>${picture(x)}${x.colors?strip(x):''}<figcaption>${[x.medium,x.credit].filter(Boolean).join(' · ')}</figcaption></figure>
@@ -105,8 +106,8 @@
       ${section('接着看')}${row(next)}</article>`
   }
   function lab(){
-    const items=[['studio','图片赏析','读图、取色和 AI 点评',ART[0]],['color','色彩实验室','取色、调和配色与文字对比',ART[1]],['space','空间实验室','移动家具，改变光线与材质',lessons.find(x=>x.area==='室内')],['practice','审美训练','构图平衡、辨色、版式判断',lessons[0]]]
-    return `<div class="topline"><span class="kicker">观察与练习</span><span class="mono small">04</span></div><div class="toolList">${items.map(([k,t,s,x])=>`<button data-act="${k}" class="toolItem"><img src="${(x||ART[2]).img}" alt=""><div class="grow"><h3>${t}</h3><div class="small">${s}</div></div>${icon('chevron-right',17)}</button>`).join('')}</div>`
+    const items=[['lighting','光影实验室','室内、电影、杂志 · 布光对照',lessons.find(x=>x.stage)],['studio','图片赏析','读图、取色和 AI 点评',ART[0]],['color','色彩实验室','取色、调和配色与文字对比',ART[1]],['space','空间实验室','移动家具，改变光线与材质',lessons.find(x=>x.area==='室内')],['practice','审美训练','构图平衡、辨色、版式判断',lessons[0]]]
+    return `<div class="topline"><span class="kicker">观察与练习</span><span class="mono small">0${items.length}</span></div><div class="toolList">${items.map(([k,t,s,x])=>`<button data-act="${k}" class="toolItem"><img src="${(x||ART[2]).img}" alt=""><div class="grow"><h3>${t}</h3><div class="small">${s}</div></div>${icon('chevron-right',17)}</button>`).join('')}</div>`
   }
 
   // Only the index, notes and tags go in localStorage. Photo data stays in IndexedDB.
@@ -177,7 +178,7 @@
       ${news.settings()}<h2>图片与隐私</h2><p class="small">作品、课程和实验工具随应用提供。收藏的图片副本、笔记和学习记录仅保存在此设备。清除应用数据或卸载会一并移除。</p>
       <p class="small">AI 赏析可选用阿里云百炼（北京）。密钥由 Android 密钥库保护。每次发送前都需要确认，可能产生服务费用。原始资料链接在浏览器打开。</p>
       <button class="minor" data-act="config">${aiButton()}</button>
-      <h2>关于观物</h2><p class="small">版本 2.0.0 · ${ART.length} 件开放馆藏、${lessons.length} 节课、${masters.length} 位设计师和 ${styles.length} 个风格条目。每日轮换作品，周刊持续归档，另附八篇典藏选编。</p>
+      <h2>关于观物</h2><p class="small">版本 2.1.0 · ${ART.length} 件开放馆藏、${lessons.length} 节课、${masters.length} 位设计师和 ${styles.length} 个风格条目。每日轮换作品，周刊持续归档，另附八篇典藏选编。</p>
       <p class="small">馆藏图片由大都会艺术博物馆开放获取，出处见各作品页。讲解与教学图由本应用编写制作。</p>
       <button class="minor" data-act="licenses">字体与图标许可</button></div>`
   }
@@ -206,6 +207,7 @@
     const routes={today:home,week:()=>news.weekly(route),project:()=>news.details(route),compare:()=>news.compare(route),classic:classicPage,learn:catalog,explore:catalog,article:()=>article(book(id)),saved,lab,settings,
       search:()=>`<input id="query" class="field" type="search" placeholder="作品、风格、设计师或课程" value="${esc(route.q)}"><section id="found">${search(route.q||'')}</section>`}
     page.innerHTML=routes[name]?.()||'<div id="workspace"></div>'
+    if(name==='lighting')cleanup=LightLab.mountLight($('#workspace'),id)
     if(name==='space'||name==='practice')cleanup=mountLab($('#workspace'),name,Number(id)||0)
     if(name==='studio'||name==='color')cleanup=mountStudio($('#workspace'),id,name)
     if(name==='saved')page.querySelectorAll('[data-image]').forEach(img=>photos('get',img.dataset.image).then(x=>{if(x) img.src=x.img}).catch(()=>toast('未能读取图片')))

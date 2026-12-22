@@ -4,6 +4,13 @@
 
 以下资料用于核对具体作品、历史背景和设计思路。纸上练习及观察建议属于编者的解读。网页仅在读者主动打开时访问，已有内容可离线学习。
 
+## 光影与灯光
+
+- 室内分层与色温　[美国能源部住宅照明手册](https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/26467.pdf) 与 [LED Lighting](https://www.energy.gov/energysaver/led-lighting)
+- 墙面质感　[ERCO · Wallwashing](https://www.erco.com/en/knowledge/fundamentals/wallwashing/)
+- 电影人物与窗影　[ARRI Lighting Handbook](https://www.arri.com/resource/blob/83996/409091c612f371b0c68b41d9dcb636db/arri-lighting-handbook-english-data.pdf)
+- 杂志封面静物　[Adobe · Product photography](https://www.adobe.com/uk/creativecloud/photography/discover/product-photography.html)
+
 ## 设计学堂
 
 - 同一个灰，两种感觉　[Interaction of Color](https://www.albersfoundation.org/alberses/teaching/interaction-of-color)

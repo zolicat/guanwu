@@ -6,8 +6,10 @@ Guanwu is a Chinese-language Android app for practicing visual analysis. Study a
 
 ## What you can do
 
+- Explore six lessons on interior, film and editorial lighting. Save one setup and compare it with another as you adjust the direction, softness, fill, color temperature and accent light. The illustrations show visual relationships and do not measure illuminance.
+
 - Explore interiors, architecture, film sets, stages, exhibitions and installations from public feeds. Browse photo sequences, compare two projects and organize references with tags and notes.
-- Study 20 open-access artworks, 12 lessons, 14 design styles and 10 designer profiles offline. Experiment with composition guides, color sampling, grayscale and furniture layouts.
+- Study 20 open-access artworks, 18 lessons, 14 design styles and 10 designer profiles offline. Experiment with composition guides, color sampling, grayscale and furniture layouts.
 - Browse dated weekly selections with a short reading prompt and exercise. The cutoff is Sunday at 18:00 Beijing time. Publication and opt-in notifications can be delayed. The historical selection is not continuous.
 
 ## Installation and privacy

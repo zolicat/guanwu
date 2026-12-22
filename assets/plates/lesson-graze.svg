@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="室内布光示意" viewBox="0 0 640 400" width="640" height="400"><defs>
+      <linearGradient id="studywall" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#101822"/><stop offset="1" stop-color="#414349"/></linearGradient>
+      <linearGradient id="studybody" x1="1" x2="0" y1="0" y2=".15">
+        <stop stop-color="rgb(255,212,168)"/><stop offset="0.3424" stop-color="rgb(255,212,168)" stop-opacity="0.7674000000000001"/>
+        <stop offset="0.5656" stop-color="#48434a" stop-opacity="0.7112"/><stop offset="1" stop-color="#171c25" stop-opacity="0.734"/>
+      </linearGradient>
+      <radialGradient id="studywash" cx=".5" cy=".5"><stop stop-color="rgb(255,212,168)" stop-opacity=".92"/><stop offset="1" stop-color="rgb(255,212,168)" stop-opacity="0"/></radialGradient>
+      <filter id="studysoft" x="-50%" y="-80%" width="200%" height="260%"><feGaussianBlur stdDeviation="4.14"/></filter>
+    </defs><rect width="640" height="400" fill="url(#studywall)"/><rect width="640" height="400" fill="#ece3d1" opacity="0.19"/>
+      <path d="M0 0L92 32V290L0 379Z" fill="#151e27" opacity=".48"/>
+      <path d="M0 379L92 290H640V400H0Z" fill="#694d41"/>
+      <path d="M90 31H640M90 289H640" stroke="#d2c2a3" opacity=".4" stroke-width="3"/>
+      <path d="M305 36 L158.8 291 H481.2 L335 36Z" fill="rgb(255,212,168)" opacity=".2" filter="url(#studysoft)"/>
+      <ellipse cx="320" cy="188" rx="213.6" ry="245" fill="url(#studywash)" opacity="0.71"/>
+      <path d="M298 31 h44" stroke="rgb(255,212,168)" stroke-width="6"/>
+      <g transform="translate(159 78)">
+        <rect x="-6" y="-6" width="145" height="130" fill="#312823"/>
+        <rect width="133" height="118" fill="#baaa8c"/><circle cx="89" cy="34" r="24" fill="#c35032"/>
+        <path d="M0 96 L57 41 133 113V118H0Z" fill="#36494c"/>
+      </g>
+      <ellipse cx="225" cy="117" rx="136" ry="158" fill="url(#studywash)" opacity="0"/>
+      <path d="M163 311 L511 311 589 387H52Z" fill="#938370"/>
+      <ellipse cx="320" cy="340" rx="320" ry="46" fill="url(#studywash)" opacity="0.55"/>
+      <g fill="#211c1c"><path d="M490 315h66v5h-66Z"/><path d="M521 130h5v188h-5Z"/></g>
+      <ellipse cx="516" cy="158" rx="119" ry="134" fill="url(#studywash)" opacity="0"/>
+      <path d="M498 114H548L569 166H477Z" fill="rgb(255,212,168)" opacity="0.37"/>
+      <ellipse cx="328" cy="325" rx="74.97" ry="13" filter="url(#studysoft)" opacity=".66" fill="#19151b"/>
+      <rect x="179" y="218" width="285" height="94" rx="22" fill="#805339"/>
+      <rect x="179" y="218" width="285" height="94" rx="22" fill="url(#studybody)" opacity=".48"/>
+      <rect x="167" y="266" width="309" height="47" rx="11" fill="#76523e"/>
+      <rect x="180" y="263" width="286" height="29" rx="10" fill="#b3825f"/>
+      <path d="M318 265V290M192 313v12m251-12v12" stroke="#272021" stroke-width="6"/>
+      <path d="M392 222L449 232L438 272L381 263Z" fill="#304248"/>
+      <ellipse cx="437" cy="252" rx="148" ry="89" fill="url(#studywash)" opacity="0"/>
+      <ellipse cx="273" cy="368" rx="36.75" ry="13" filter="url(#studysoft)" opacity=".66" fill="#19151b"/><path d="M231 339v27M314 339v27" stroke="#29201d" stroke-width="7"/>
+      <ellipse cx="273" cy="339" rx="79" ry="17" fill="#3f3029"/>
+      <ellipse cx="273" cy="333" rx="79" ry="17" fill="#d7bd91"/>
+      <path d="M250 327l45 1 9 9-46 1Z" fill="#fff2ca"/></svg>

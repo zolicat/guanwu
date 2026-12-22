@@ -5,6 +5,7 @@ window.newDesk=function newDesk(api){
   const labels={all:'精选',room:'室内',arch:'建筑',stage:'场景',more:'其他'}
   const sources=['Design Milk','Design Milk','Dezeen','Dezeen','Dezeen','Dezeen','Design Milk','谷德']
   const subtypes=[
+    ['灯光',/lighting design|luminaires?|lighting installation|light installation|lighting scheme|照明|光影|灯光|灯具/i],
     ['展览',/exhibition|museum display|gallery space|展览|展陈/i],
     ['舞台',/\bstage design|scenography|\bopera\b|\bconcert\b|theatre|舞台|performances/i],
     ['影视',/\bfilm|television|cinema|sci-fi|movie|production design|netflix|hollywood/i],
@@ -171,6 +172,7 @@ window.newDesk=function newDesk(api){
     ${a.count?`<div class="actions goStudio"><button class="primary" data-act="studio:${token}">${icon('photo-search',18)}分析本图 · AI 赏析</button><button class="minor" data-act="color:${token}">${icon('palette',18)}提取配色</button></div>`:`<p class="small">该订阅未附图。可前往原文查看项目。</p>`}
     <h2>${esc(a.angle[0])}</h2><div class="small">观物 · 观察提示</div>
     <p>${esc(a.angle[1])}</p><p>${esc(topics[a.area][2])}</p>
+    <button class="minor" data-act="lighting:${a.area==='stage'?'film':a.area==='more'?'print':'room'}">练习布光与光影对照</button>
     ${a.intro?`<details class="netOrigin"><summary>来源摘要${a.by?' · '+esc(a.by):''}</summary><p class="small">${esc(a.intro)}</p></details>`:''}
     ${a.credit?`<div class="small">图像署名线索 · ${esc(a.credit)}</div>`:''}
     <a class="inline netLink" href="${esc(a.link)}">${icon('external-link',17)} 原文、设计及摄影署名 · ${a.publisher}</a>

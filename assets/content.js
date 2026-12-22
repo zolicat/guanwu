@@ -277,6 +277,156 @@ window.LEARN = {
         "why": "框景由眼睛、开口和远景共同决定。移动视点，三者的相对位置随之变化。"
       },
       "source": "https://whc.unesco.org/en/list/813/"
+    },
+    {
+      "id": "lesson-layers",
+      "title": "客厅只开顶灯，为什么显得平？",
+      "sub": "室内 · 分层布光",
+      "area": "光影",
+      "img": "plates/lesson-layers.svg",
+      "description": "试着在同一间客厅里找出三个任务。",
+      "body": [
+        "环境光让人看清走道和家具，阅读灯照到书页，重点光让画或一段墙面先被注意。只靠一盏居中的顶灯，三个地方往往一起变亮，视线缺少落点。",
+        "先按生活动线决定哪些地方需要看清，再从坐着的视角检查灯罩是否挡住刺眼的光源。保留适度暗部，别让走道突然变得难以辨认。"
+      ],
+      "task": "傍晚分别拍一张只开顶灯和一张开阅读灯加背景灯的照片。锁定手机曝光，比较书页、背墙和通道。",
+      "quiz": {
+        "q": "希望读书时不把整个房间照得很亮，先调哪里？",
+        "options": [
+          "把顶灯调到最大",
+          "把有遮光罩的阅读灯移到书页一侧",
+          "熄掉全部背景灯"
+        ],
+        "correct": 1,
+        "why": "让光先服务书页，还要检查手影与眩光。"
+      },
+      "source": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/26467.pdf",
+      "stage": "room"
+    },
+    {
+      "id": "lesson-graze",
+      "title": "墙面的纹理要不要突出？",
+      "sub": "室内 · 洗墙与擦墙",
+      "area": "光影",
+      "img": "plates/lesson-graze.svg",
+      "description": "同一面墙，换个入射方向就能改变质感。",
+      "body": [
+        "光线贴着表面扫过，凸起会在旁边留下细长的影子。石材、砖缝会更有触感，墙皮的小凹坑也会暴露。",
+        "洗墙更重视整面墙亮度的均匀。想突出挂画，可以选中一块区域照亮，再观察画框和玻璃反光。灯具配光、离墙距离都会改变结果。"
+      ],
+      "task": "把一张揉过的纸展开靠墙，用手电从正面再从侧边照，比较凹凸处的投影。",
+      "quiz": {
+        "q": "想突出砖缝的凹凸，先试哪种光？",
+        "options": [
+          "沿墙面斜擦",
+          "正面大面积均匀打亮",
+          "只改变灯光颜色"
+        ],
+        "correct": 0,
+        "why": "斜擦更容易让砖缝形成局部阴影。"
+      },
+      "source": "https://www.erco.com/en/knowledge/fundamentals/wallwashing/",
+      "stage": "room"
+    },
+    {
+      "id": "lesson-colourlight",
+      "title": "餐桌和窗外的两种白",
+      "sub": "室内 · 色温与环境色",
+      "area": "光影",
+      "img": "plates/lesson-colourlight.svg",
+      "description": "傍晚窗外偏蓝时，餐桌上的暖光更显眼。",
+      "body": [
+        "色温描述白光偏暖还是偏冷。低色温的白光偏暖，高色温偏冷。色温并不告诉你灯有多亮，也不能单独说明食物颜色是否自然。",
+        "同一盏灯打到木墙和白墙上，反射光会带上不同的颜色。现场比较要把灯、材料和窗外的光放在一起看。"
+      ],
+      "task": "在同一视角锁定曝光和白平衡，试两种色温。看白瓷盘和木桌哪一部分变化更大。",
+      "quiz": {
+        "q": "把灯从 3000 K 改成 5000 K，一定会发生什么？",
+        "options": [
+          "照度翻倍",
+          "显色更准确",
+          "光色偏冷"
+        ],
+        "correct": 2,
+        "why": "色温改变不代表照度或显色能力同步变化。"
+      },
+      "source": "https://www.energy.gov/energysaver/led-lighting",
+      "stage": "room"
+    },
+    {
+      "id": "lesson-keylight",
+      "title": "电影里，谁在暗处？",
+      "sub": "电影 · 主光与补光",
+      "area": "光影",
+      "img": "plates/lesson-keylight.svg",
+      "description": "先遮住背景，只看脸部明暗分界。",
+      "body": [
+        "主光决定亮面朝向。补光主要抬起背光一侧，让眼窝和面部暗部保留信息。补光越弱，亮暗分界往往越明显。",
+        "同一机位下，先让人物一侧轮廓靠近暗背景，再加一条来自身后的窄光。看轮廓是否更好辨认，是否抢过表情。"
+      ],
+      "task": "用一只白色杯子代替演员。台灯从一侧照，另一侧移入白纸板，比较杯身暗部。",
+      "quiz": {
+        "q": "主光位置不变，想保留暗面细节，先试什么？",
+        "options": [
+          "把主光移到正后方",
+          "在暗面补一块白色反光板",
+          "把背景压暗"
+        ],
+        "correct": 1,
+        "why": "反光板能把一部分光反射回暗面。"
+      },
+      "source": "https://www.arri.com/resource/blob/83996/409091c612f371b0c68b41d9dcb636db/arri-lighting-handbook-english-data.pdf",
+      "stage": "film"
+    },
+    {
+      "id": "lesson-storylight",
+      "title": "从窗影读出时间",
+      "sub": "电影 · 光源动机",
+      "area": "光影",
+      "img": "plates/lesson-storylight.svg",
+      "description": "一道斜光能让观众猜到画面之外的窗户。",
+      "body": [
+        "先问这束光在故事里可能来自哪里。窗框、百叶和门缝会在墙面留下形状，灯具即使不入镜，观众也能推测它的位置。",
+        "再比较两个相邻镜头，记下人物亮面的方向、背景色温和影子边缘。切换视角后这些线索是否仍指向同一扇窗？"
+      ],
+      "task": "给同一个走廊做清晨与深夜两版草图。只动光的方向和冷暖，写下你推测的光源。",
+      "quiz": {
+        "q": "检查两个镜头的光线是否连贯，优先比较什么？",
+        "options": [
+          "主光相对人物和窗户的位置",
+          "演员衣服的价格",
+          "背景有几件家具"
+        ],
+        "correct": 0,
+        "why": "换机位后仍可用实际光源与物体的位置关系检查连续性。"
+      },
+      "source": "https://www.arri.com/resource/blob/83996/409091c612f371b0c68b41d9dcb636db/arri-lighting-handbook-english-data.pdf",
+      "stage": "film"
+    },
+    {
+      "id": "lesson-printlight",
+      "title": "杂志封面的光与留白",
+      "sub": "平面 · 材质与文字",
+      "area": "光影",
+      "img": "plates/lesson-printlight.svg",
+      "description": "商品上的高光和标题在争夺同一块位置吗？",
+      "body": [
+        "在产品旁放一块大白板，反光瓶身常会映出一条宽高光。移动白板，观察高光是否挡住商标。小而集中的光源更容易投下边缘清楚的影子。",
+        "把画面缩成手机缩略图。先看产品轮廓，再检查标题与背景的明暗差。可以移动灯或换一个裁切，让投影引导视线，给字留出安静的背景。"
+      ],
+      "task": "用台灯、白纸和一个玻璃杯拍两版封面。固定标题位置，调整光源让文字更好读。",
+      "quiz": {
+        "q": "高光正好盖住产品标签，优先怎么做？",
+        "options": [
+          "加大所有文字",
+          "提高整张照片曝光",
+          "改变光源或反光板的角度"
+        ],
+        "correct": 2,
+        "why": "改变反射关系有机会把高光移出标签。"
+      },
+      "source": "https://www.adobe.com/uk/creativecloud/photography/discover/product-photography.html",
+      "stage": "print"
     }
   ],
   "styles": [

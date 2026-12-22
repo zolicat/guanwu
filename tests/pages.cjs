@@ -152,6 +152,16 @@ async function run(browser, origin, width, height) {
     assert.equal(await $('.bookList .listItem').count(),lessons.length)
     await checkImages()
     await fit('learn')
+    await tap('lighting')
+    await $('.li-save').tap()
+    await $('[data-setup="0"]').tap()
+    await $('.li-compare').tap()
+    assert.equal(await $('.li-stage figure').count(),2)
+    for (const scene of ['room','film','print']) {
+      await $('[data-mode="'+scene+'"]').tap()
+      await fit('lighting-'+scene)
+    }
+    await tap('back')
     const lesson=lessons[0], correct=lesson.quiz.correct
     await $('.bookList .listItem').first().tap()
     await tap('answer:'+((correct+1)%lesson.quiz.options.length))

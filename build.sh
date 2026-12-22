@@ -22,7 +22,7 @@ if [[ -z "${GW_STORE:-}" ]]; then
     exit 0
 fi
 : "${GW_PASSWORD_FILE:?Provide the local keystore password file path}"
-apk=out/Guanwu-2.0.0.apk
+apk=out/Guanwu-2.1.0.apk
 apksigner sign --ks "$GW_STORE" --ks-key-alias "${GW_ALIAS:-guanwu}" --ks-pass "file:$GW_PASSWORD_FILE" --out "$apk" "$work/aligned.apk"
 apksigner verify --verbose "$apk"
 zipalign -c -P 16 4 "$apk"

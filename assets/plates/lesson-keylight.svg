@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="电影布光示意" viewBox="0 0 640 400" width="640" height="400"><defs>
+      <linearGradient id="studywall" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#101822"/><stop offset="1" stop-color="#414349"/></linearGradient>
+      <linearGradient id="studybody" x1="0" x2="1" y1="0" y2=".15">
+        <stop stop-color="rgb(255,218,184)"/><stop offset="0.39039999999999997" stop-color="rgb(255,218,184)" stop-opacity="0.7582000000000001"/>
+        <stop offset="0.6526" stop-color="#48434a" stop-opacity="0.7416"/><stop offset="1" stop-color="#171c25" stop-opacity="0.762"/>
+      </linearGradient>
+      <radialGradient id="studywash" cx=".5" cy=".5"><stop stop-color="rgb(255,218,184)" stop-opacity=".92"/><stop offset="1" stop-color="rgb(255,218,184)" stop-opacity="0"/></radialGradient>
+      <filter id="studysoft" x="-50%" y="-80%" width="200%" height="260%"><feGaussianBlur stdDeviation="5.9399999999999995"/></filter>
+    </defs><rect width="640" height="400" fill="url(#studywall)"/><rect width="640" height="400" fill="#ece3d1" opacity="0.17"/>
+        <path d="M38.4375 36 h196v246H38.4375Z" fill="rgb(255,218,184)" opacity=".32"/>
+        <path d="M136.4375 36v246M38.4375 172h196" stroke="#202532" stroke-width="12"/>
+        <path d="M38.4375 36l196 0L524.375 386h-261Z" fill="rgb(255,218,184)" opacity=".22" filter="url(#studysoft)"/>
+        <ellipse cx="136.4375" cy="126" rx="247.44" ry="209" fill="url(#studywash)" opacity="0.6"/>
+        <ellipse cx="416.25" cy="180" rx="144" ry="180" fill="url(#studywash)" opacity="0.26"/>
+        <g transform="translate(323 210) scale(1 1) translate(-323 -210)">
+          <path d="M215 394Q213 311 306 271L302 233L281 224L273 184L252 181L268 155Q263 81 333 77Q407 79 390 168L367 219L367 267Q454 292 492 394Z" fill="#2b2326"/>
+          <path d="M306 263L302 233L281 224L273 184L252 181L268 155Q263 81 333 77Q407 79 390 168L367 219L367 273L324 311Z" fill="url(#studybody)" opacity="0.8666"/>
+          <path d="M268 139Q237 81 309 63Q432 44 400 191L368 234L349 147L322 115Z" fill="#202029"/>
+          <path d="M276 153l23 -6M287 201l-10 3" stroke="#39272a" stroke-width="5"/>
+          <path d="M310 63Q426 46 399 190L370 231V266Q450 294 475 352" fill="none" stroke="rgb(255,218,184)" opacity="0.26" stroke-width="5"/>
+          <path d="M300 266L332 306L377 261" fill="none" stroke="#566164" stroke-width="12"/>
+        </g>
+        <path d="M0 0H640V36H0ZM0 364H640V400H0Z" fill="#10131b"/></svg>
